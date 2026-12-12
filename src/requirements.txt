@@ -1,0 +1,6 @@
+# runtime pins for dota-2-tool (qcux-3d96e7)
+click>=8,<9
+tomli; python_version < '3.11'
+rich
+# v44t-b49e
+# 6zesvy
