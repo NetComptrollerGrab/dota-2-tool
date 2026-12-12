@@ -1,0 +1,11 @@
+{
+  "name": "dota-2-tool",
+  "version": "0.4.19",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node state.js"
+  },
+  "rev": "3aj8-4397"
+}
+# 5jrbht
